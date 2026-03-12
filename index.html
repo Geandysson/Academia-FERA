@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academia FERA - Taekwondo</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="src/images/soco-removebg-preview.png">
+</head>
+<body>
+    <!-- Header -->
+    <header id="header" class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo -->
+                <div class="logo">
+                    <img src="https://customer-assets.emergentagent.com/job_taekwondo-academy-5/artifacts/unk660mx_logoRedonda.PNG" 
+                         alt="Academia Viana Logo" class="logo-img">
+                    <div class="logo-text">
+                        <div class="logo-title">Academia FERA</div>
+                        <div class="logo-subtitle">Taekwondo</div>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="nav-desktop">
+                    <a href="#home" class="nav-link">Início</a>
+                    <a href="#about" class="nav-link">Sobre</a>
+                    <a href="#master" class="nav-link">Mestre</a>
+                    <a href="#gallery" class="nav-link">Galeria</a>
+                    <a href="#schedule" class="nav-link">Horários</a>
+                    <a href="#location" class="nav-link">Localização</a>
+                    <a href="#contact" class="nav-link">Contato</a>
+                </nav>
+
+                <!-- CTA Button -->
+                <a href="#contact" class="btn btn-primary btn-desktop">Aula Experimental</a>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span class="hamburger"></span>
+                </button>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <nav class="nav-mobile" id="mobileMenu">
+                <a href="#home" class="nav-link-mobile">Início</a>
+                <a href="#about" class="nav-link-mobile">Sobre</a>
+                <a href="#master" class="nav-link-mobile">Mestre</a>
+                <a href="#gallery" class="nav-link-mobile">Galeria</a>
+                <a href="#schedule" class="nav-link-mobile">Horários</a>
+                <a href="#location" class="nav-link-mobile">Localização</a>
+                <a href="#contact" class="nav-link-mobile">Contato</a>
+                <a href="#contact" class="btn btn-primary btn-mobile">Aula Experimental</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <img src="src/images/logo.JPG" alt="Taekwondo">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="badge">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+                <span>Arte Marcial Coreana</span>
+            </div>
+            <h1 class="hero-title">
+                Desperte o <span class="text-green">Guerreiro</span><br>
+                que existe em você.
+            </h1>
+            <p class="hero-subtitle">
+                Treine disciplina, força e respeito. Mais que uma arte marcial, um estilo de vida que transforma corpo e mente.
+            </p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary btn-large">
+                    Agendar Aula Experimental
+                    <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                </a>
+                <a href="#about" class="btn btn-secondary btn-large">Saiba Mais</a>
+            </div>
+            <div class="hero-features">
+                <div class="feature-card">
+                    <svg class="icon-feature icon-blue" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    </svg>
+                    <h3>Autodefesa</h3>
+                    <p>Técnicas eficazes para proteção pessoal</p>
+                </div>
+                <div class="feature-card">
+                    <svg class="icon-feature icon-red" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <circle cx="12" cy="12" r="6"></circle>
+                        <circle cx="12" cy="12" r="2"></circle>
+                    </svg>
+                    <h3>Disciplina Mental</h3>
+                    <p>Foco, concentração e controle emocional</p>
+                </div>
+                <div class="feature-card">
+                    <svg class="icon-feature icon-yellow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                    </svg>
+                    <h3>Condicionamento</h3>
+                    <p>Força, flexibilidade e resistência</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge-section">Sobre Nós</span>
+                <h2 class="section-title">
+                    Mais que luta, uma <span class="text-green">filosofia de vida.</span>
+                </h2>
+                <p class="section-subtitle">
+                    Na Academia FERA, o Taekwondo vai além das técnicas de combate. Formamos indivíduos completos,
+                    preparados para os desafios da vida com disciplina, respeito e determinação.
+                </p>
+            </div>
+
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon icon-blue">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"/><path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"/><path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4"/><path d="M17.599 6.5a3 3 0 0 0 .399-1.375"/><path d="M6.003 5.125A3 3 0 0 0 6.401 6.5"/><path d="M3.477 10.896a4 4 0 0 1 .585-.396"/><path d="M19.938 10.5a4 4 0 0 1 .585.396"/><path d="M6 18a4 4 0 0 1-1.967-.516"/><path d="M19.967 17.484A4 4 0 0 1 18 18>
+                            <path d="M12 2a10 10 0 0 1 10 10 4 4 0 0 1-5 5 4 4 0 0 1-5-5 4 4 0 0 1-5 5 4 4 0 0 1-5-5 10 10 0 0 1 10-10Z"></path>
+                        </svg>
+                    </div>
+                    <h3>Disciplina Mental</h3>
+                    <p>Desenvolvemos foco, concentração e controle emocional através de técnicas milenares do Taekwondo.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon icon-red">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
+                    </div>
+                    <h3>Respeito e Valores</h3>
+                    <p>Cultivamos princípios fundamentais: cortesia, integridade, perseverança, autocontrole e espírito indomável.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon icon-green">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                    </div>
+                    <h3>Autodefesa Prática</h3>
+                    <p>Técnicas eficazes de defesa pessoal que podem ser aplicadas em situações reais do dia a dia.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon icon-yellow">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                            <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                            <path d="M4 22h16"></path>
+                            <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                            <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                            <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+                        </svg>
+                    </div>
+                    <h3>Condicionamento Físico</h3>
+                    <p>Treinamento completo que desenvolve força, flexibilidade, agilidade e resistência cardiovascular.</p>
+                </div>
+            </div>
+
+            <div class="mission-box">
+                <h3>Nosso Propósito</h3>
+                <p>
+                    Acreditamos que o verdadeiro caminho do guerreiro não está apenas na força física, mas na
+                    <strong class="text-green">construção do caráter</strong>, no desenvolvimento da 
+                    <strong class="text-emerald">disciplina mental</strong> e no cultivo do 
+                    <strong class="text-teal">respeito mútuo</strong>.
+                    Cada treino é uma oportunidade de superação e crescimento pessoal.
+                </p>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number text-green">15+</div>
+                    <div class="stat-label">Anos de Experiência</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number text-emerald">200+</div>
+                    <div class="stat-label">Alunos Ativos</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number text-teal">50+</div>
+                    <div class="stat-label">Faixas Pretas</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number text-green-dark">100%</div>
+                    <div class="stat-label">Dedicação</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Master Section -->
+    <section id="master" class="master">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge-section badge-green">Liderança</span>
+                <h2 class="section-title">
+                    Conheça o <span class="text-green">Mestre Geandsson Viana</span>
+                </h2>
+                <p class="section-subtitle">
+                    Experiência, dedicação e paixão pelo ensino do Taekwondo tradicional
+                </p>
+            </div>
+
+            <div class="master-grid">
+                <div class="master-image">
+                    <div class="image-glow"></div>
+                    <img src="src/images/Mestre.jpg" alt="Mestre Geandsson Viana">
+                    <div class="image-overlay">
+                        <h3>Mestre Geandsson Viana</h3>
+                        <p class="text-green">4º Dan - Faixa Preta</p>
+                    </div>
+                </div>
+
+                <div class="master-content">
+                    <div class="bio-box">
+                        <h3>Trajetória e Experiência</h3>
+                        <p>
+                            Com mais de <strong class="text-green">20 anos de dedicação ao Taekwondo</strong>, o Mestre Geandsson Viana é
+                            reconhecido como uma das maiores referências em artes marciais da região de Aracaju.
+                        </p>
+                        <p>
+                            Graduado como <strong class="text-green-dark">4º Dan Faixa Preta</strong> pela Federação Mundial de Taekwondo,
+                            ele combina técnica tradicional coreana com metodologias modernas de ensino, criando um ambiente
+                            de aprendizado único e transformador.
+                        </p>
+                        <p>
+                            Sua filosofia vai além das técnicas de combate: busca desenvolver em cada aluno os valores
+                            fundamentais do Taekwondo - <strong>cortesia, integridade, perseverança, autocontrole e espírito
+                            indomável</strong>.
+                        </p>
+                        <p>
+                            Campeão em diversas competições regionais e nacionais, o Mestre Viana dedica sua vida à formação
+                            de novos atletas e, principalmente, à construção do caráter e disciplina de seus alunos.
+                        </p>
+                    </div>
+
+                    <div class="quote-box">
+                        <div class="quote-mark">"</div>
+                        <p class="quote-text">
+                            O verdadeiro guerreiro não é aquele que nunca cai, mas sim aquele que sempre se levanta.
+                            No Taekwondo, cada treino é uma oportunidade de superação.
+                        </p>
+                        <p class="quote-author">— Mestre Geandsson Viana</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <div class="achievement-icon icon-black">
+                        <svg width="32" height="32" viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="9" y="9" width="6" height="8" rx="1" />
+        
+        <path d="M4 11H10V17H4C3.45 17 3 16.55 3 16V12C3 11.45 3.45 11 4 11Z" />
+        
+        <path d="M18 11H24C24.55 11 25 11.45 25 12V16C25 16.55 24.55 17 24 17H18V11Z" />
+        
+        <path d="M11.5 19L9 25" />
+        
+        <path d="M16.5 19L19 25" />
+    </svg>
+                    </div>
+                    <h4>4º Dan Faixa Preta</h4>
+                    <p>Certificado pela Federação Mundial de Taekwondo</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon icon-red">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <circle cx="12" cy="12" r="6"></circle>
+                            <circle cx="12" cy="12" r="2"></circle>
+                        </svg>
+                    </div>
+                    <h4>20 Anos de Experiência</h4>
+                    <p>Dedicados ao ensino e prática do Taekwondo</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon icon-green">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                    </div>
+                    <h4>500+ Alunos Formados</h4>
+                    <p>Transformando vidas através da arte marcial</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon icon-yellow">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="8" r="7"></circle>
+                            <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                        </svg>
+                    </div>
+                    <h4>Campeão Regional</h4>
+                    <p>Múltiplos títulos em competições nacionais</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge-section badge-green">Galeria</span>
+                <h2 class="section-title">
+                    Momentos de <span class="text-green">superação</span>
+                </h2>
+                <p class="section-subtitle">
+                    Acompanhe a evolução dos nossos alunos e os melhores momentos dos treinos
+                </p>
+            </div>
+
+            <div class="gallery-tabs">
+                <button class="tab-btn active" data-tab="photos">
+                    <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                        <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                        <polyline points="21 15 16 10 5 21"></polyline>
+                    </svg>
+                    Fotos
+                </button>
+                <button class="tab-btn" data-tab="videos">
+                    <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                    </svg>
+                    Vídeos
+                </button>
+            </div>
+
+            <div class="tab-content active" id="photos-tab">
+                <div class="photos-grid">
+                    <div class="photo-card" data-image="src/images/Treino1.jpg">
+                        <img src="src/images/Treino1.jpg" alt="Treino ao Ar Livre">
+                        <div class="photo-overlay">
+                            <h4>Voltando da Pandemia</h4>
+                            <p>Sessão de treinamento com todo gás, pós Pandemia</p>
+                        </div>
+                        <span class="photo-badge">Ver Mais</span>
+                    </div>
+                    <div class="photo-card" data-image="src/images/treino9.jpg">
+                        <img src="src/images/treino9.jpg" alt="Técnicas de Chute">
+                        <div class="photo-overlay">
+                            <h4>Técnicas de Chute</h4>
+                            <p>Aperfeiçoamento de golpes</p>
+                        </div>
+                        <span class="photo-badge">Ver Mais</span>
+                    </div>
+                    <div class="photo-card" data-image="src/images/treino6.jpg">
+                        <img src="src/images/treino6.jpg" alt="Sparring Controlado">
+                        <div class="photo-overlay">
+                            <h4>Treino com os Veteranos</h4>
+                            <p>Treino de combate supervisionado</p>
+                        </div>
+                        <span class="photo-badge">Ver Mais</span>
+                    </div>
+                    <div class="photo-card" data-image="src/images/treino7.jpg">
+                        <img src="src/images/treino7.jpg" alt="Treino em Grupo">
+                        <div class="photo-overlay">
+                            <h4>Treino em Grupo</h4>
+                            <p>União e disciplina coletiva</p>
+                        </div>
+                        <span class="photo-badge">Ver Mais</span>
+                    </div>
+                    <div class="photo-card" data-image="src/images/camisa.jpg">
+                        <img src="src/images/camisa.jpg" alt="Camisa FERA">
+                        <div class="photo-overlay">
+                            <h4>Camisa FERA</h4>
+                            <p>Uniforme para Campeonato, Eventos ou o dia a dia.</p>
+                        </div>
+                        <span class="photo-badge">Ver mais</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="videos-tab">
+                <div class="videos-grid">
+                    <div class="video-card">
+                       <video src="src/images/videoTreino.mp4" width="100%"></video>
+                        <div class="video-play">
+                            <svg viewBox="0 0 24 24" fill="white" stroke="white" stroke-width="2">
+                                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                            </svg>
+                        </div>
+                        <div class="video-info">
+                            <h4>Demonstração de Poomsae</h4>
+                            <span class="video-duration">3:45</span>
+                        </div>
+                    </div>
+                    <div class="video-card">
+                        <video src="src/images/videoluta.mp4" width="100%"></video>
+                        <div class="video-play">
+                            <svg viewBox="0 0 24 24" fill="white" stroke="white" stroke-width="2">
+                                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                            </svg>
+                        </div>
+                        <div class="video-info">
+                            <h4>Exame de Faixa - Turma 2024</h4>
+                            <span class="video-duration">5:20</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cta-box">
+                <h3>Venha Fazer Parte da Nossa História</h3>
+                <p>Agende uma aula experimental e experimente a transformação que o Taekwondo pode proporcionar</p>
+                <a href="#contact" class="btn btn-primary">Agendar Aula Experimental</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section id="schedule" class="schedule">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge-section badge-green">Horários e Eventos</span>
+                <h2 class="section-title">
+                    Planeje seu <span class="text-green">treinamento</span>
+                </h2>
+                <p class="section-subtitle">
+                    Confira nossos horários de treino e os próximos eventos da academia
+                </p>
+            </div>
+
+            <div class="schedule-grid">
+                <div class="schedule-card">
+                    <div class="card-header">
+                        <div class="header-icon icon-blue">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" width="24" height="24" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Horários de Treino</h3>
+                    </div>
+                    <div class="schedule-list">
+                        <div class="schedule-item">
+                            <div class="schedule-info">
+                                <svg class="icon-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" width="20" height="20" stroke-width="2">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                    <circle cx="9" cy="7" r="4"></circle>
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                </svg>
+                                <div>
+                                    <h4>Segunda-feira</h4>
+                                    <p>Todos os Alunos</p>
+                                </div>
+                            </div>
+                            <div class="schedule-time">19:30 - 21:00</div>
+                        </div>
+                        <div class="schedule-item">
+                            <div class="schedule-info">
+                                <svg class="icon-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                    <circle cx="9" cy="7" r="4"></circle>
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                </svg>
+                                <div>
+                                    <h4>Terça-feira</h4>
+                                    <p>Todos os Alunos</p>
+                                </div>
+                            </div>
+                            <div class="schedule-time">19:30 - 21:00</div>
+                        </div>
+                        <div class="schedule-item">
+                            <div class="schedule-info">
+                                <svg class="icon-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                    <circle cx="9" cy="7" r="4"></circle>
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                </svg>
+                                <div>
+                                    <h4>Quarta-feira</h4>
+                                    <p>Todos os Alunos</p>
+                                </div>
+                            </div>
+                            <div class="schedule-time">19:30 - 21:00</div>
+                        </div>
+                        <div class="schedule-item">
+                            <div class="schedule-info">
+                                <svg class="icon-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                    <circle cx="9" cy="7" r="4"></circle>
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                </svg>
+                                <div>
+                                    <h4>Quinta-feira</h4>
+                                    <p>Todos os Alunos</p>
+                                </div>
+                            </div>
+                            <div class="schedule-time">19:30 - 21:00</div>
+                        </div>
+                        <div class="schedule-item">
+                            <div class="schedule-info">
+                                <svg class="icon-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                    <circle cx="9" cy="7" r="4"></circle>
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                </svg>
+                                <div>
+                                    <h4>Sexta-feira</h4>
+                                    <p>Todos os Alunos</p>
+                                </div>
+                            </div>
+                            <div class="schedule-time">19:30 - 21:00</div>
+                        </div>
+                    </div>
+                    <div class="schedule-note">
+                        <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="16" y1="2" x2="16" y2="6"></line>
+                            <line x1="8" y1="2" x2="8" y2="6"></line>
+                            <line x1="3" y1="10" x2="21" y2="10"></line>
+                        </svg>
+                        Sábados e Domingos: Descanso
+                    </div>
+                </div>
+
+                <div class="events-card">
+                    <div class="card-header">
+                        <div class="header-icon icon-yellow">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                                <path d="M4 22h16"></path>
+                                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+                            </svg>
+                        </div>
+                        <h3>Próximos Eventos</h3>
+                    </div>
+                    <div class="events-list">
+                        <div class="event-item bg-green">
+                            <div class="event-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                                </svg>
+                            </div>
+                            <div class="event-content">
+                                <h4>Exame de Faixa - 1º Semestre</h4>
+                                <div class="event-meta">
+                                    <span>📅 15 de Março de 2025</span>
+                                    <span>🕐 14:00</span>
+                                </div>
+                                <p>Avaliação para mudança de graduação. Todos os alunos elegíveis devem comparecer.</p>
+                            </div>
+                        </div>
+                        <div class="event-item bg-emerald">
+                            <div class="event-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                                </svg>
+                            </div>
+                            <div class="event-content">
+                                <h4>Campeonato Regional</h4>
+                                <div class="event-meta">
+                                    <span>📅 10 de Maio de 2025</span>
+                                    <span>🕐 08:00</span>
+                                </div>
+                                <p>Torneio regional de Taekwondo. Inscrições abertas para faixas coloridas e pretas.</p>
+                            </div>
+                        </div>
+                        <div class="event-item bg-teal">
+                            <div class="event-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                                </svg>
+                            </div>
+                            <div class="event-content">
+                                <h4>Workshop de Poomsae</h4>
+                                <div class="event-meta">
+                                    <span>📅 22 de Junho de 2025</span>
+                                    <span>🕐 10:00</span>
+                                </div>
+                                <p>Treinamento especial focado em formas e técnicas tradicionais do Taekwondo.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="location">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge-section badge-green">Localização</span>
+                <h2 class="section-title">
+                    Venha nos <span class="text-green">visitar.</span>
+                </h2>
+                <p class="section-subtitle">
+                    Estamos localizados no coração de Aracaju, prontos para recebê-lo.
+                </p>
+            </div>
+
+            <div class="location-grid">
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1958.958253666183!2d-37.08586686190908!3d-10.89394980596187!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x71ab2de4ebf25bd%3A0xd7e4a8daeaf2b623!2sCRAS%20Jo%C3%A3o%20de%20Oliveira%20Sobral!5e0!3m2!1spt-BR!2sbr!4v1773341573198!5m2!1spt-BR!2sbr"
+                        width="100%" 
+                        height="500" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+
+                <div class="info-cards">
+                    <div class="info-card bg-green">
+                        <div class="info-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                        </div>
+                        <h3>Endereço</h3>
+                        <p>
+                            CRAS João de Oliveira Sobral
+                            R. Sr. do Bonfim, 106 - Santos Dumont<br>
+                            Aracaju - SE
+                        </p>
+                        <a href="https://www.google.com/maps/place/CRAS+João+de+Oliveira+Sobral/@-10.8939498,-37.0858669,18z/data=!4m6!3m5!1s0x71ab2de4ebf25bd:0xd7e4a8daeaf2b623!8m2!3d-10.8946873!4d-37.0861847!16s%2Fg%2F11hcw0wck4?entry=ttu&g_ep=EgoyMDI2MDMxMC4wIKXMDSoASAFQAw%3D%3D" 
+                           target="_blank" class="link-green">
+                            <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+                            </svg>
+                            Como Chegar
+                        </a>
+                    </div>
+
+                    <div class="info-card bg-green">
+                        <div class="info-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Horário de Funcionamento</h3>
+                        <div class="hours-list">
+                            <div class="hours-item">
+                                <span>Segunda a Sexta</span>
+                                <span class="text-green">19:30 - 21:00</span>
+                            </div>
+                            <div class="hours-item">
+                                <span>Sábado e Domingo</span>
+                                <span class="text-gray">Fechado</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="info-card bg-whatsapp">
+                        <div class="info-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                        </div>
+                        <h3>Contato Rápido</h3>
+                        <p>Entre em contato conosco via WhatsApp</p>
+                        <a href="https://wa.me/5579999999999" target="_blank" class="btn btn-whatsapp">
+                            <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                            Chamar no WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge-section badge-green">Contato</span>
+                <h2 class="section-title">
+                    Comece sua <span class="text-green">jornada hoje</span>
+                </h2>
+                <p class="section-subtitle">
+                    Entre em contato conosco e agende sua aula experimental gratuita
+                </p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="form-container">
+                    <h3>Envie uma Mensagem</h3>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label>Nome Completo</label>
+                            <input type="text" name="name" required placeholder="Seu nome">
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" name="email" required placeholder="seu@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label>Telefone</label>
+                            <input type="tel" name="phone" required placeholder="(00) 00000-0000">
+                        </div>
+                        <div class="form-group">
+                            <label>Mensagem</label>
+                            <textarea name="message" required rows="5" placeholder="Conte-nos um pouco sobre você e seus objetivos..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            Enviar Mensagem
+                            <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="22" y1="2" x2="11" y2="13"></line>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                            </svg>
+                        </button>
+                    </form>
+                    <div id="formSuccess" class="form-success hidden">
+                        <div class="success-icon">✓</div>
+                        <h4>Mensagem Enviada!</h4>
+                        <p>Entraremos em contato em breve. Prepare-se para iniciar sua jornada no Taekwondo!</p>
+                    </div>
+                </div>
+
+                <div class="contact-info">
+                    <div class="whatsapp-box">
+                        <div class="whatsapp-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                            </svg>
+                        </div>
+                        <h3>Fale Conosco no WhatsApp</h3>
+                        <p>Atendimento rápido e direto. Tire suas dúvidas e agende sua aula experimental agora!</p>
+                        <a href="https://wa.me/5579999999999" target="_blank" class="btn btn-whatsapp">
+                            <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                            Chamar no WhatsApp
+                        </a>
+                    </div>
+
+                    <div class="direct-contact">
+                        <h3>Contato Direto</h3>
+                        <a href="tel:+5579999999999" class="contact-link">
+                            <div class="contact-link-icon icon-green">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="contact-label">Telefone</span>
+                                <span class="contact-value">(79) 99999-9999</span>
+                            </div>
+                        </a>
+                        <a href="mailto:contato@academiaviana.com" class="contact-link">
+                            <div class="contact-link-icon icon-red">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="contact-label">Email</span>
+                                <span class="contact-value">contato@academiaviana.com</span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="social-media">
+                        <h3>Redes Sociais</h3>
+                        <p>Acompanhe nossas novidades e treinos</p>
+                        <div class="social-links">
+                            <a href="https://instagram.com" target="_blank" class="social-btn instagram">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                                </svg>
+                                <span>Instagram</span>
+                            </a>
+                            <a href="https://facebook.com" target="_blank" class="social-btn facebook">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                                </svg>
+                                <span>Facebook</span>
+                            </a>
+                            <a href="https://youtube.com" target="_blank" class="social-btn youtube">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+                                    <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+                                </svg>
+                                <span>YouTube</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <img src="https://customer-assets.emergentagent.com/job_taekwondo-academy-5/artifacts/unk660mx_logoRedonda.PNG" 
+                             alt="Academia Viana Logo" class="logo-img-footer">
+                        <div class="logo-text">
+                            <div class="logo-title">Academia Viana</div>
+                            <div class="logo-subtitle">Taekwondo</div>
+                        </div>
+                    </div>
+                    <p>Formando guerreiros com disciplina, respeito e determinação desde 2005.</p>
+                    <div class="footer-social">
+                        <a href="https://instagram.com" target="_blank" class="social-icon instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="https://facebook.com" target="_blank" class="social-icon facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                        <a href="https://youtube.com" target="_blank" class="social-icon youtube">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+                                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Links Rápidos</h4>
+                    <a href="#home">Início</a>
+                    <a href="#about">Sobre Nós</a>
+                    <a href="#master">Mestre</a>
+                    <a href="#gallery">Galeria</a>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Informações</h4>
+                    <a href="#schedule">Horários</a>
+                    <a href="#location">Localização</a>
+                    <a href="#contact">Contato</a>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Contato</h4>
+                    <div class="footer-contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        <span>Rua Denisia Cristina Bastos, Bugio, 141<br>Aracaju - SE</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                        <a href="tel:+5579999999999">(79) 99999-9999</a>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                        <a href="mailto:contato@academiaviana.com">contato@academiaviana.com</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Academia Viana Taekwondo. Todos os direitos reservados.</p>
+                <p>Feito com ❤️ para formar guerreiros</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Image Modal -->
+    <div id="imageModal" class="modal">
+        <button class="modal-close">&times;</button>
+        <img id="modalImage" src="" alt="">
+        <div id="modalCaption" class="modal-caption"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

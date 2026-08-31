@@ -1,4 +1,4 @@
-# Academia Viana - Taekwondo Website
+# Academia FERA Taekwondo Website
 ## HTML, CSS & JavaScript Puro
 
 Este é um site profissional para uma Academia de Taekwondo, desenvolvido com HTML, CSS e JavaScript puros (sem frameworks).
@@ -53,11 +53,11 @@ Acesse: http://localhost:8080
 
 ### Cores
 As cores principais estão definidas no arquivo `styles.css`:
-- Verde Principal: `#059669`
+- Verde Principal: `#03a547`
 - Verde Escuro: `#047857`
 - Verde Claro: `#10b981`
 - Esmeralda: `#10b981`
-- Teal: `#14b8a6`
+- Teal: `#0d9488`
 
 Para alterar as cores, busque por esses valores no arquivo CSS e substitua.
 
@@ -135,20 +135,20 @@ O formulário atualmente exibe apenas uma mensagem de sucesso (frontend only).
 Para enviar emails reais, você precisará adicionar um backend (PHP, Node.js, etc.).
 
 ### Imagens
-As imagens atuais são genéricas do Unsplash/Pexels. Substitua pelas fotos reais da academia.
+As imagens atuais são da Academia FERA.
 
 ## 🔧 Modificações Comuns
 
 ### Alterar Telefone e Email
 Procure por:
 - `(79) 99999-9999` 
-- `contato@academiaviana.com`
+- `contato@academiafera.com`
 
 E substitua em todos os lugares no `index.html`.
 
 ### Alterar Endereço
 Procure por:
-- `Rua Denisia Cristina Bastos, Bugio, 141. Aracaju-SE`
+- `CRAS João de Oliveira Sobral R. Sr. do Bonfim, 106 - Santos Dumont Aracaju-SE`
 
 E atualize no `index.html` e na URL do Google Maps.
 
@@ -159,19 +159,6 @@ e substitua pelos links reais das redes sociais.
 ### Alterar Horários
 Edite a seção "Schedule" no `index.html` para mudar os horários de treino.
 
-## 📦 Hospedagem
-
-### Opções Gratuitas
-- **Netlify**: Arraste a pasta e solte no site
-- **Vercel**: Upload via GitHub ou diretamente
-- **GitHub Pages**: Commit no repositório e ative nas configurações
-- **Firebase Hosting**: `firebase deploy`
-
-### Passo a Passo (Netlify)
-1. Acesse [netlify.com](https://netlify.com)
-2. Arraste a pasta `/html-version/` para o site
-3. Seu site estará online em segundos!
-
 ## 💡 Dicas
 
 1. **Otimização de Imagens**: Comprima as imagens antes de usar
@@ -179,22 +166,6 @@ Edite a seção "Schedule" no `index.html` para mudar os horários de treino.
 3. **Analytics**: Adicione Google Analytics se necessário
 4. **Performance**: Minimize CSS e JS para produção
 5. **Backup**: Mantenha cópias dos arquivos
-
-## 📞 Suporte
-
-Para dúvidas ou problemas:
-1. Verifique se todos os arquivos estão na mesma pasta
-2. Teste em diferentes navegadores
-3. Verifique o Console do navegador (F12) para erros
-
-## ✨ Créditos
-
-- Design: Academia Viana
-- Desenvolvimento: HTML, CSS, JavaScript Puro
-- Imagens: Unsplash & Pexels (temporárias)
-- Ícones: SVG inline
-
----
 
 **Desenvolvido com ❤️ para formar guerreiros**
 

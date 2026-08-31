@@ -349,79 +349,129 @@
                 </button>
             </div>
 
-            <div class="tab-content active" id="photos-tab">
-                <div class="photos-grid">
-                    <div class="photo-card" data-image="src/images/Treino1.jpg">
-                        <img src="src/images/Treino1.jpg" alt="Treino ao Ar Livre">
-                        <div class="photo-overlay">
-                            <h4>Voltando da Pandemia</h4>
-                            <p>Sessão de treinamento com todo gás, pós Pandemia</p>
-                        </div>
-                        <span class="photo-badge">Ver Mais</span>
-                    </div>
-                    <div class="photo-card" data-image="src/images/treino9.jpg">
-                        <img src="src/images/treino9.jpg" alt="Técnicas de Chute">
-                        <div class="photo-overlay">
-                            <h4>Técnicas de Chute</h4>
-                            <p>Aperfeiçoamento de golpes</p>
-                        </div>
-                        <span class="photo-badge">Ver Mais</span>
-                    </div>
-                    <div class="photo-card" data-image="src/images/treino6.jpg">
-                        <img src="src/images/treino6.jpg" alt="Sparring Controlado">
-                        <div class="photo-overlay">
-                            <h4>Treino com os Veteranos</h4>
-                            <p>Treino de combate supervisionado</p>
-                        </div>
-                        <span class="photo-badge">Ver Mais</span>
-                    </div>
-                    <div class="photo-card" data-image="src/images/treino7.jpg">
-                        <img src="src/images/treino7.jpg" alt="Treino em Grupo">
-                        <div class="photo-overlay">
-                            <h4>Treino em Grupo</h4>
-                            <p>União e disciplina coletiva</p>
-                        </div>
-                        <span class="photo-badge">Ver Mais</span>
-                    </div>
-                    <div class="photo-card" data-image="src/images/camisa.jpg">
-                        <img src="src/images/camisa.jpg" alt="Camisa FERA">
-                        <div class="photo-overlay">
-                            <h4>Camisa FERA</h4>
-                            <p>Uniforme para Campeonato, Eventos ou o dia a dia.</p>
-                        </div>
-                        <span class="photo-badge">Ver mais</span>
-                    </div>
-                </div>
-            </div>
+           <!-- FOTOS: Carrossel com fileiras de 4 horizontais + 2 verticais -->
+<div class="tab-content active" id="photos-tab">
+    <div class="photo-carousel-wrapper">
+        <button class="carousel-btn carousel-prev" id="photoPrev">&#8592;</button>
+        <div class="photo-carousel-viewport">
+            <div class="photo-carousel-track" id="photoTrack">
 
-            <div class="tab-content" id="videos-tab">
-                <div class="videos-grid">
-                    <div class="video-card">
-                       <video src="src/images/videoTreino.mp4" width="100%"></video>
-                        <div class="video-play">
-                            <svg viewBox="0 0 24 24" fill="white" stroke="white" stroke-width="2">
-                                <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                            </svg>
+                <!-- === FILEIRA 1 === -->
+                <div class="carousel-row">
+                    <div class="carousel-horizontals">
+                        <div class="photo-card" data-image="src/images/Treino1.jpg">
+                            <img src="src/images/Treino1.jpg" alt="Treino 1">
+                            <div class="photo-overlay"><h4>Voltando da Pandemia</h4><p>Sessão de treinamento pós Pandemia</p></div>
+                            <span class="photo-badge">Ver Mais</span>
                         </div>
-                        <div class="video-info">
-                            <h4>Demonstração de Poomsae</h4>
-                            <span class="video-duration">3:45</span>
+                        <div class="photo-card" data-image="src/images/treino9.jpg">
+                            <img src="src/images/treino9.jpg" alt="Técnicas de Chute">
+                            <div class="photo-overlay"><h4>Técnicas de Chute</h4><p>Aperfeiçoamento de golpes</p></div>
+                            <span class="photo-badge">Ver Mais</span>
+                        </div>
+                        <div class="photo-card" data-image="src/images/treino6.jpg">
+                            <img src="src/images/treino6.jpg" alt="Treino Veteranos">
+                            <div class="photo-overlay"><h4>Treino com os Veteranos</h4><p>Treino de combate supervisionado</p></div>
+                            <span class="photo-badge">Ver Mais</span>
+                        </div>
+                        <div class="photo-card" data-image="src/images/treino7.jpg">
+                            <img src="src/images/treino7.jpg" alt="Treino em Grupo">
+                            <div class="photo-overlay"><h4>Treino em Grupo</h4><p>União e disciplina coletiva</p></div>
+                            <span class="photo-badge">Ver Mais</span>
                         </div>
                     </div>
-                    <div class="video-card">
-                        <video src="src/images/videochutesArthur.mp4" width="100%"></video>
-                        <div class="video-play">
-                            <svg viewBox="0 0 24 24" fill="white" stroke="white" stroke-width="2">
-                                <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                            </svg>
+                    <div class="carousel-verticals">
+                        <div class="photo-card photo-vertical" data-image="src/images/camisa.jpg">
+                            <img src="src/images/camisa.jpg" alt="Camisa FERA">
+                            <div class="photo-overlay"><h4>Camisa FERA</h4><p>Uniforme para Campeonato e eventos.</p></div>
+                            <span class="photo-badge">Ver Mais</span>
                         </div>
-                        <div class="video-info">
-                            <h4>Exame de Faixa - Turma 2024</h4>
-                            <span class="video-duration">5:20</span>
+                        <div class="photo-card photo-vertical" data-image="src/images/Treino1.jpg">
+                            <img src="src/images/Treino1.jpg" alt="Foto Vertical 2">
+                            <div class="photo-overlay"><h4>Foto Vertical 2</h4><p>Descrição da foto</p></div>
+                            <span class="photo-badge">Ver Mais</span>
                         </div>
                     </div>
                 </div>
+
+                <!-- === FILEIRA 2 (adicione mais fileiras assim) === -->
+                <div class="carousel-row">
+                    <div class="carousel-horizontals">
+                        <div class="photo-card" data-image="src/images/treino6.jpg">
+                            <img src="src/images/treino6.jpg" alt="Foto H1">
+                            <div class="photo-overlay"><h4>Título Foto</h4><p>Descrição</p></div>
+                            <span class="photo-badge">Ver Mais</span>
+                        </div>
+                        <div class="photo-card" data-image="src/images/treino7.jpg">
+                            <img src="src/images/treino7.jpg" alt="Foto H2">
+                            <div class="photo-overlay"><h4>Título Foto</h4><p>Descrição</p></div>
+                            <span class="photo-badge">Ver Mais</span>
+                        </div>
+                        <div class="photo-card" data-image="src/images/Treino1.jpg">
+                            <img src="src/images/Treino1.jpg" alt="Foto H3">
+                            <div class="photo-overlay"><h4>Título Foto</h4><p>Descrição</p></div>
+                            <span class="photo-badge">Ver Mais</span>
+                        </div>
+                        <div class="photo-card" data-image="src/images/treino9.jpg">
+                            <img src="src/images/treino9.jpg" alt="Foto H4">
+                            <div class="photo-overlay"><h4>Título Foto</h4><p>Descrição</p></div>
+                            <span class="photo-badge">Ver Mais</span>
+                        </div>
+                    </div>
+                    <div class="carousel-verticals">
+                        <div class="photo-card photo-vertical" data-image="src/images/camisa.jpg">
+                            <img src="src/images/camisa.jpg" alt="Foto V1">
+                            <div class="photo-overlay"><h4>Título Vertical</h4><p>Descrição</p></div>
+                            <span class="photo-badge">Ver Mais</span>
+                        </div>
+                        <div class="photo-card photo-vertical" data-image="src/images/treino9.jpg">
+                            <img src="src/images/treino9.jpg" alt="Foto V2">
+                            <div class="photo-overlay"><h4>Título Vertical</h4><p>Descrição</p></div>
+                            <span class="photo-badge">Ver Mais</span>
+                        </div>
+                    </div>
+                </div>
+
             </div>
+        </div>
+        <button class="carousel-btn carousel-next" id="photoNext">&#8594;</button>
+    </div>
+    <div class="carousel-dots" id="photoDots"></div>
+</div>
+
+<!-- VÍDEOS: 2 horizontais + 2 verticais, modal ao clicar -->
+<div class="tab-content" id="videos-tab">
+    <div class="videos-grid-new">
+        <div class="video-card-new video-horizontal" data-title="Demonstração de Poomsae" data-desc="Apresentação completa de poomsae">
+            <video src="src/images/videoTreino.mp4"></video>
+            <div class="video-play-btn">
+                <svg viewBox="0 0 24 24" fill="white"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+            </div>
+            <div class="video-info-bar"><h4>Demonstração de Poomsae</h4><span>3:45</span></div>
+        </div>
+        <div class="video-card-new video-horizontal" data-title="Exame de Faixa 2024" data-desc="Turma de alunos no exame de faixa">
+            <video src="src/images/videochutesArthur.mp4"></video>
+            <div class="video-play-btn">
+                <svg viewBox="0 0 24 24" fill="white"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+            </div>
+            <div class="video-info-bar"><h4>Exame de Faixa - Turma 2024</h4><span>5:20</span></div>
+        </div>
+        <div class="video-card-new video-vertical" data-title="Treino de Chutes" data-desc="Sequência de chutes do aluno Arthur">
+            <video src="src/images/videochutesArthur.mp4"></video>
+            <div class="video-play-btn">
+                <svg viewBox="0 0 24 24" fill="white"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+            </div>
+            <div class="video-info-bar"><h4>Treino de Chutes</h4><span>1:30</span></div>
+        </div>
+        <div class="video-card-new video-vertical" data-title="Treino Geral" data-desc="Sessão de treino coletivo">
+            <video src="src/images/videoTreino.mp4"></video>
+            <div class="video-play-btn">
+                <svg viewBox="0 0 24 24" fill="white"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+            </div>
+            <div class="video-info-bar"><h4>Treino Geral</h4><span>2:10</span></div>
+        </div>
+    </div>
+</div>
 
             <div class="cta-box">
                 <h3>Venha Fazer Parte da Nossa História</h3>
@@ -839,7 +889,7 @@
                         <img src="https://customer-assets.emergentagent.com/job_taekwondo-academy-5/artifacts/unk660mx_logoRedonda.PNG" 
                              alt="Academia Viana Logo" class="logo-img-footer">
                         <div class="logo-text">
-                            <div class="logo-title">Academia Viana</div>
+                            <div class="logo-title">Academia FERA</div>
                             <div class="logo-subtitle">Taekwondo</div>
                         </div>
                     </div>
@@ -907,7 +957,7 @@
             </div>
 
             <div class="footer-bottom">
-                <p>© 2026 Academia Viana Taekwondo. Todos os direitos reservados.</p>
+                <p>© 2026 Academia FERA Taekwondo. Todos os direitos reservados.</p>
                 <p>Feito com ❤️ para formar guerreiros</p>
             </div>
         </div>
@@ -920,6 +970,14 @@
         <div id="modalCaption" class="modal-caption"></div>
     </div>
 
+    <!-- Video Modal -->
+<div id="videoModal" class="modal video-modal">
+    <button class="modal-close" id="videoModalClose">&times;</button>
+    <div class="video-modal-content">
+        <video id="modalVideo" controls></video>
+        <div id="videoCaption" class="modal-caption"></div>
+    </div>
+</div>
     <script src="script.js"></script>
 </body>
 </html>

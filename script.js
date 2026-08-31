@@ -49,36 +49,66 @@ mobileMenuBtn.addEventListener('click', () => {
 });
 
 // Gallery tabs
+// ===== GALLERY TABS =====
 const tabBtns = document.querySelectorAll('.tab-btn');
 const tabContents = document.querySelectorAll('.tab-content');
 
 tabBtns.forEach(btn => {
     btn.addEventListener('click', () => {
         const targetTab = btn.dataset.tab;
-        
-        // Remove active from all
         tabBtns.forEach(b => b.classList.remove('active'));
         tabContents.forEach(c => c.classList.remove('active'));
-        
-        // Add active to clicked
         btn.classList.add('active');
         document.getElementById(targetTab + '-tab').classList.add('active');
     });
 });
 
-// Image modal
-const photoCards = document.querySelectorAll('.photo-card');
+// ===== CARROSSEL DE FOTOS =====
+const photoTrack = document.getElementById('photoTrack');
+const photoDots = document.getElementById('photoDots');
+const photoRows = photoTrack ? photoTrack.querySelectorAll('.carousel-row') : [];
+let currentSlide = 0;
+
+function buildDots() {
+    photoDots.innerHTML = '';
+    photoRows.forEach((_, i) => {
+        const dot = document.createElement('button');
+        dot.classList.add('carousel-dot');
+        if (i === 0) dot.classList.add('active');
+        dot.addEventListener('click', () => goToSlide(i));
+        photoDots.appendChild(dot);
+    });
+}
+
+function goToSlide(index) {
+    currentSlide = index;
+    photoTrack.style.transform = `translateX(-${index * 100}%)`;
+    document.querySelectorAll('.carousel-dot').forEach((d, i) => {
+        d.classList.toggle('active', i === index);
+    });
+}
+
+if (photoTrack && photoRows.length > 0) {
+    buildDots();
+    document.getElementById('photoPrev').addEventListener('click', () => {
+        goToSlide(currentSlide > 0 ? currentSlide - 1 : photoRows.length - 1);
+    });
+    document.getElementById('photoNext').addEventListener('click', () => {
+        goToSlide(currentSlide < photoRows.length - 1 ? currentSlide + 1 : 0);
+    });
+}
+
+// ===== MODAL DE FOTOS =====
 const modal = document.getElementById('imageModal');
 const modalImage = document.getElementById('modalImage');
 const modalCaption = document.getElementById('modalCaption');
 const modalClose = document.querySelector('.modal-close');
 
-photoCards.forEach(card => {
+document.querySelectorAll('.photo-card').forEach(card => {
     card.addEventListener('click', () => {
         const imageSrc = card.dataset.image;
         const title = card.querySelector('h4').textContent;
         const description = card.querySelector('p').textContent;
-        
         modalImage.src = imageSrc;
         modalCaption.innerHTML = `<h3>${title}</h3><p>${description}</p>`;
         modal.classList.add('active');
@@ -98,24 +128,39 @@ modal.addEventListener('click', (e) => {
     }
 });
 
-const videoCards = document.querySelectorAll('.video-card');
+// ===== MODAL DE VÍDEOS =====
+const videoModal = document.getElementById('videoModal');
+const modalVideo = document.getElementById('modalVideo');
+const videoCaption = document.getElementById('videoCaption');
+const videoModalClose = document.getElementById('videoModalClose');
 
-videoCards.forEach(card => {
-    const video = card.querySelector('video');
-
-    card.addEventListener('click' , () => {
-        if (video.paused) {
-            video.play();
-            card.classList.add('playing');
-        } else {
-            video.pause();
-            card.classList.remove('playing');
-        }
+document.querySelectorAll('.video-card-new').forEach(card => {
+    card.addEventListener('click', () => {
+        const videoSrc = card.querySelector('video').src;
+        const title = card.dataset.title;
+        const desc = card.dataset.desc;
+        modalVideo.src = videoSrc;
+        videoCaption.innerHTML = `<h3>${title}</h3><p>${desc}</p>`;
+        videoModal.classList.add('active');
+        document.body.style.overflow = 'hidden';
+        modalVideo.play();
     });
+});
 
-    video.addEventListener('ended' , () => {
-        card.classList.remove('playing');
-    });
+videoModalClose.addEventListener('click', () => {
+    videoModal.classList.remove('active');
+    modalVideo.pause();
+    modalVideo.src = '';
+    document.body.style.overflow = 'auto';
+});
+
+videoModal.addEventListener('click', (e) => {
+    if (e.target === videoModal) {
+        videoModal.classList.remove('active');
+        modalVideo.pause();
+        modalVideo.src = '';
+        document.body.style.overflow = 'auto';
+    }
 });
 
 // Contact form

@@ -23,7 +23,7 @@ Este projeto é um site institucional para a **Academia FERA Taekwondo**, com fo
 
 <div align="center">
 
- ![Demonstração do site](src/images/demo.gif.mp4)
+![Demonstração do site](src/images/demo.gif)
 
 </div>
 
